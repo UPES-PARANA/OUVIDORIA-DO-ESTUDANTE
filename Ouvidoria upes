@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ouvidoria do Estudante - UPES Paraná</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <img src="logo-upes.png" alt="Logo da UPES" class="logo">
+    <h1>Ouvidoria do Estudante</h1>
+    <p>Um canal da UPES Paraná para ouvir, acolher e agir junto aos estudantes.</p>
+    <button id="saidaRapida">🚪 Sair rápido</button>
+  </header>
+
+  <main>
+    <form id="ouvidoriaForm">
+      <h2>Envie seu relato</h2>
+
+      <label for="nome">Nome completo:</label>
+      <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+      <label for="email">E-mail para contato:</label>
+      <input type="email" id="email" placeholder="email@exemplo.com" required>
+
+      <label for="escola">Nome da escola:</label>
+      <input type="text" id="escola" placeholder="Ex: Colégio Estadual Exemplo" required>
+
+      <label for="tipo">Tipo de situação:</label>
+      <select id="tipo" required>
+        <option value="">Selecione</option>
+        <option value="violencia">Violência ou assédio</option>
+        <option value="discriminacao">Discriminação</option>
+        <option value="infraestrutura">Problemas de infraestrutura</option>
+        <option value="gestao">Problemas com a gestão escolar</option>
+        <option value="outros">Outros</option>
+      </select>
+
+      <label for="descricao">Descreva o ocorrido:</label>
+      <textarea id="descricao" placeholder="Conte com detalhes o que aconteceu..." required></textarea>
+
+      <button type="submit">Enviar relato</button>
+    </form>
+
+    <div id="mensagem"></div>
+  </main>
+
+  <footer>
+    <p>© 2025 União Paranaense dos Estudantes Secundaristas (UPES)</p>
+    <p>
+      <a href="https://www.instagram.com/upes_parana" target="_blank">@upes_parana</a> |
+      <a href="mailto:executiva.upes@gmail.com">executiva.upes@gmail.com</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
